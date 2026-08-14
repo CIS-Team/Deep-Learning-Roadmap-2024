@@ -1,0 +1,12 @@
+# Datasets the labs download on first run (MNIST, FashionMNIST, CIFAR-10)
+data/
+
+# Model files written by Lab 17 (state dicts, TorchScript, ONNX)
+artifacts/
+*.onnx
+*.onnx.data
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

@@ -1,0 +1,43 @@
+<svg viewBox="0 0 780 286" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CNN architecture" width="100%" style="max-width:780px;height:auto;display:block;margin:0 auto">
+<defs>
+<marker id="ca-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<style>
+.tca { font: 500 13px system-ui,sans-serif; fill: currentColor; }
+.sca { font: 400 11px system-ui,sans-serif; fill: currentColor; opacity: .72; }
+.bca { font: 600 14px system-ui,sans-serif; fill: currentColor; }
+.mca { font: italic 13px Georgia,serif; fill: currentColor; }
+.lnca { stroke: currentColor; stroke-width: 1.6; fill: none; opacity:.75;
+           marker-end: url(#ca-arrow); }
+.plca { stroke: currentColor; stroke-width: 1.3; fill: none; opacity:.5; }
+.bxca { stroke: currentColor; stroke-opacity:.45; stroke-width:1.4; }
+</style>
+<text x="400" y="22" text-anchor="middle" class="bca">A typical convolutional network</text>
+<rect x="24" y="120.0" width="74" height="60" rx="5" fill="#64B5CD" fill-opacity="0.28" stroke="#64B5CD" class="bxca"/><text x="61.0" y="150.0" text-anchor="middle" dominant-baseline="middle" class="sca">image</text>
+<text x="61" y="198.0" text-anchor="middle" class="sca">28&#215;28&#215;1</text>
+<line x1="98" y1="150" x2="112" y2="150" class="lnca"/>
+<rect x="116" y="105.0" width="74" height="90" rx="5" fill="#4C72B0" fill-opacity="0.28" stroke="#4C72B0" class="bxca"/><text x="153.0" y="150.0" text-anchor="middle" dominant-baseline="middle" class="sca">conv</text>
+<text x="153" y="213.0" text-anchor="middle" class="sca">28&#215;28&#215;16</text>
+<line x1="190" y1="150" x2="204" y2="150" class="lnca"/>
+<rect x="208" y="117.0" width="74" height="66" rx="5" fill="#8172B3" fill-opacity="0.28" stroke="#8172B3" class="bxca"/><text x="245.0" y="150.0" text-anchor="middle" dominant-baseline="middle" class="sca">pool</text>
+<text x="245" y="201.0" text-anchor="middle" class="sca">14&#215;14&#215;16</text>
+<line x1="282" y1="150" x2="296" y2="150" class="lnca"/>
+<rect x="300" y="113.0" width="74" height="74" rx="5" fill="#4C72B0" fill-opacity="0.28" stroke="#4C72B0" class="bxca"/><text x="337.0" y="150.0" text-anchor="middle" dominant-baseline="middle" class="sca">conv</text>
+<text x="337" y="205.0" text-anchor="middle" class="sca">14&#215;14&#215;32</text>
+<line x1="374" y1="150" x2="388" y2="150" class="lnca"/>
+<rect x="392" y="125.0" width="74" height="50" rx="5" fill="#8172B3" fill-opacity="0.28" stroke="#8172B3" class="bxca"/><text x="429.0" y="150.0" text-anchor="middle" dominant-baseline="middle" class="sca">pool</text>
+<text x="429" y="193.0" text-anchor="middle" class="sca">7&#215;7&#215;32</text>
+<line x1="466" y1="150" x2="480" y2="150" class="lnca"/>
+<rect x="484" y="133.0" width="74" height="34" rx="5" fill="#CCB974" fill-opacity="0.28" stroke="#CCB974" class="bxca"/><text x="521.0" y="150.0" text-anchor="middle" dominant-baseline="middle" class="sca">flatten</text>
+<text x="521" y="185.0" text-anchor="middle" class="sca">1568</text>
+<line x1="558" y1="150" x2="572" y2="150" class="lnca"/>
+<rect x="576" y="133.0" width="74" height="34" rx="5" fill="#55A868" fill-opacity="0.28" stroke="#55A868" class="bxca"/><text x="613.0" y="150.0" text-anchor="middle" dominant-baseline="middle" class="sca">dense</text>
+<text x="613" y="185.0" text-anchor="middle" class="sca">128</text>
+<line x1="650" y1="150" x2="664" y2="150" class="lnca"/>
+<rect x="668" y="133.0" width="74" height="34" rx="5" fill="#DD8452" fill-opacity="0.28" stroke="#DD8452" class="bxca"/><text x="705.0" y="150.0" text-anchor="middle" dominant-baseline="middle" class="sca">output</text>
+<text x="705" y="185.0" text-anchor="middle" class="sca">10</text>
+<text x="400" y="252" text-anchor="middle" class="sca">Feature maps shrink in width and height while growing in depth,</text>
+<text x="400" y="270" text-anchor="middle" class="sca">then flatten into a vector for the classifier.</text>
+</svg>

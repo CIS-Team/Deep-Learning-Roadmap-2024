@@ -1,0 +1,36 @@
+<svg viewBox="0 0 740 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VAE reparameterization trick" width="100%" style="max-width:740px;height:auto;display:block;margin:0 auto">
+<defs>
+<marker id="va-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<style>
+.tva { font: 500 13px system-ui,sans-serif; fill: currentColor; }
+.sva { font: 400 11px system-ui,sans-serif; fill: currentColor; opacity: .72; }
+.bva { font: 600 14px system-ui,sans-serif; fill: currentColor; }
+.mva { font: italic 13px Georgia,serif; fill: currentColor; }
+.lnva { stroke: currentColor; stroke-width: 1.6; fill: none; opacity:.75;
+           marker-end: url(#va-arrow); }
+.plva { stroke: currentColor; stroke-width: 1.3; fill: none; opacity:.5; }
+.bxva { stroke: currentColor; stroke-opacity:.45; stroke-width:1.4; }
+</style>
+<text x="360" y="22" text-anchor="middle" class="bva">The reparameterization trick</text>
+<rect x="30" y="100" width="90" height="46" rx="8" fill="#64B5CD" fill-opacity="0.22" stroke="#64B5CD" class="bxva"/><text x="75.0" y="123.0" text-anchor="middle" dominant-baseline="middle" class="tva">x</text>
+<rect x="150" y="100" width="106" height="46" rx="8" fill="#4C72B0" fill-opacity="0.24" stroke="#4C72B0" class="bxva"/><text x="203.0" y="123.0" text-anchor="middle" dominant-baseline="middle" class="tva">encoder</text>
+<rect x="292" y="66" width="92" height="40" rx="8" fill="#8172B3" fill-opacity="0.24" stroke="#8172B3" class="bxva"/><text x="338.0" y="86.0" text-anchor="middle" dominant-baseline="middle" class="tva">&#956;</text>
+<rect x="292" y="140" width="92" height="40" rx="8" fill="#8172B3" fill-opacity="0.24" stroke="#8172B3" class="bxva"/><text x="338.0" y="160.0" text-anchor="middle" dominant-baseline="middle" class="tva">log &#963;<tspan dy='-4' font-size='9'>2</tspan></text>
+<rect x="292" y="214" width="92" height="40" rx="8" fill="#CCB974" fill-opacity="0.3" stroke="#CCB974" class="bxva"/><text x="338.0" y="234.0" text-anchor="middle" dominant-baseline="middle" class="tva">&#949; ~ N(0, I)</text>
+<rect x="430" y="100" width="130" height="46" rx="8" fill="#C44E52" fill-opacity="0.24" stroke="#C44E52" class="bxva"/><text x="495.0" y="123.0" text-anchor="middle" dominant-baseline="middle" class="tva">z = &#956; + &#963; &#8857; &#949;</text>
+<rect x="596" y="100" width="106" height="46" rx="8" fill="#55A868" fill-opacity="0.24" stroke="#55A868" class="bxva"/><text x="649.0" y="123.0" text-anchor="middle" dominant-baseline="middle" class="tva">decoder</text>
+<rect x="596" y="178" width="106" height="40" rx="8" fill="#DD8452" fill-opacity="0.24" stroke="#DD8452" class="bxva"/><text x="649.0" y="198.0" text-anchor="middle" dominant-baseline="middle" class="tva">x&#770;</text>
+<line x1="120" y1="123" x2="146" y2="123" class="lnva"/>
+<line x1="256" y1="112" x2="288" y2="92" class="lnva"/>
+<line x1="256" y1="134" x2="288" y2="156" class="lnva"/>
+<line x1="384" y1="88" x2="426" y2="112" class="lnva"/>
+<line x1="384" y1="160" x2="426" y2="132" class="lnva"/>
+<line x1="384" y1="232" x2="426" y2="146" class="lnva"/>
+<line x1="560" y1="123" x2="592" y2="123" class="lnva"/>
+<line x1="649" y1="146" x2="649" y2="174" class="lnva"/>
+<text x="360" y="286" text-anchor="middle" class="sva">Randomness enters through &#949;, which has no parameters &#8212; so gradients still reach &#956; and &#963;.</text>
+<circle r="4.5" fill="#CCB974"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 338 214 L 338 190 L 430 132"/></circle>
+</svg>

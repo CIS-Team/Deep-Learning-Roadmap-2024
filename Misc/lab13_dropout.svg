@@ -1,0 +1,120 @@
+<svg viewBox="0 0 660 308" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dropout" width="100%" style="max-width:660px;height:auto;display:block;margin:0 auto">
+<defs>
+<marker id="dr-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<style>
+.tdr { font: 500 13px system-ui,sans-serif; fill: currentColor; }
+.sdr { font: 400 11px system-ui,sans-serif; fill: currentColor; opacity: .72; }
+.bdr { font: 600 14px system-ui,sans-serif; fill: currentColor; }
+.mdr { font: italic 13px Georgia,serif; fill: currentColor; }
+.lndr { stroke: currentColor; stroke-width: 1.6; fill: none; opacity:.75;
+           marker-end: url(#dr-arrow); }
+.pldr { stroke: currentColor; stroke-width: 1.3; fill: none; opacity:.5; }
+.bxdr { stroke: currentColor; stroke-opacity:.45; stroke-width:1.4; }
+</style>
+<text x="330" y="22" text-anchor="middle" class="bdr">Dropout: a different thinned network on every forward pass</text>
+<line x1="120" y1="104" x2="250" y2="70" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="104" x2="250" y2="104" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="104" x2="250" y2="138" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="104" x2="250" y2="172" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="104" x2="250" y2="206" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="104" x2="250" y2="240" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="138" x2="250" y2="70" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="138" x2="250" y2="104" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="138" x2="250" y2="138" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="138" x2="250" y2="172" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="138" x2="250" y2="206" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="138" x2="250" y2="240" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="172" x2="250" y2="70" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="172" x2="250" y2="104" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="172" x2="250" y2="138" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="172" x2="250" y2="172" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="172" x2="250" y2="206" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="172" x2="250" y2="240" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="206" x2="250" y2="70" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="206" x2="250" y2="104" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="206" x2="250" y2="138" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="206" x2="250" y2="172" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="206" x2="250" y2="206" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="120" y1="206" x2="250" y2="240" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="70" x2="380" y2="70" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="70" x2="380" y2="104" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="70" x2="380" y2="138" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="70" x2="380" y2="172" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="70" x2="380" y2="206" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="70" x2="380" y2="240" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="104" x2="380" y2="70" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="104" x2="380" y2="104" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="104" x2="380" y2="138" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="104" x2="380" y2="172" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="104" x2="380" y2="206" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="104" x2="380" y2="240" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="138" x2="380" y2="70" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="138" x2="380" y2="104" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="138" x2="380" y2="138" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="138" x2="380" y2="172" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="138" x2="380" y2="206" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="138" x2="380" y2="240" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="172" x2="380" y2="70" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="172" x2="380" y2="104" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="172" x2="380" y2="138" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="172" x2="380" y2="172" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="172" x2="380" y2="206" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="172" x2="380" y2="240" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="206" x2="380" y2="70" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="206" x2="380" y2="104" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="206" x2="380" y2="138" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="206" x2="380" y2="172" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="206" x2="380" y2="206" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="206" x2="380" y2="240" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="240" x2="380" y2="70" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="240" x2="380" y2="104" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="240" x2="380" y2="138" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="240" x2="380" y2="172" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="240" x2="380" y2="206" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="250" y1="240" x2="380" y2="240" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="70" x2="510" y2="121" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="70" x2="510" y2="155" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="70" x2="510" y2="189" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="104" x2="510" y2="121" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="104" x2="510" y2="155" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="104" x2="510" y2="189" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="138" x2="510" y2="121" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="138" x2="510" y2="155" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="138" x2="510" y2="189" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="172" x2="510" y2="121" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="172" x2="510" y2="155" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="172" x2="510" y2="189" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="206" x2="510" y2="121" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="206" x2="510" y2="155" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="206" x2="510" y2="189" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="240" x2="510" y2="121" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="240" x2="510" y2="155" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<line x1="380" y1="240" x2="510" y2="189" stroke="currentColor" stroke-width=".6" opacity=".18"/>
+<circle cx="120" cy="104" r="12" fill="#4C72B0" fill-opacity=".3" stroke="#4C72B0" stroke-width="1.4"></circle>
+<circle cx="120" cy="138" r="12" fill="#4C72B0" fill-opacity=".3" stroke="#4C72B0" stroke-width="1.4"></circle>
+<circle cx="120" cy="172" r="12" fill="#4C72B0" fill-opacity=".3" stroke="#4C72B0" stroke-width="1.4"></circle>
+<circle cx="120" cy="206" r="12" fill="#4C72B0" fill-opacity=".3" stroke="#4C72B0" stroke-width="1.4"></circle>
+<circle cx="250" cy="70" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="250" cy="104" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="0.37s" repeatCount="indefinite"/></circle>
+<circle cx="250" cy="138" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="0.74s" repeatCount="indefinite"/></circle>
+<circle cx="250" cy="172" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="1.11s" repeatCount="indefinite"/></circle>
+<circle cx="250" cy="206" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="1.48s" repeatCount="indefinite"/></circle>
+<circle cx="250" cy="240" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="1.85s" repeatCount="indefinite"/></circle>
+<circle cx="380" cy="70" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="0.02s" repeatCount="indefinite"/></circle>
+<circle cx="380" cy="104" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="0.39s" repeatCount="indefinite"/></circle>
+<circle cx="380" cy="138" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="0.76s" repeatCount="indefinite"/></circle>
+<circle cx="380" cy="172" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="1.13s" repeatCount="indefinite"/></circle>
+<circle cx="380" cy="206" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="380" cy="240" r="12" fill="#55A868" fill-opacity=".3" stroke="#55A868" stroke-width="1.4"><animate attributeName="opacity" values="1;1;.12;.12;1" keyTimes="0;.35;.4;.75;1" dur="2.2s" begin="1.87s" repeatCount="indefinite"/></circle>
+<circle cx="510" cy="121" r="12" fill="#4C72B0" fill-opacity=".3" stroke="#4C72B0" stroke-width="1.4"></circle>
+<circle cx="510" cy="155" r="12" fill="#4C72B0" fill-opacity=".3" stroke="#4C72B0" stroke-width="1.4"></circle>
+<circle cx="510" cy="189" r="12" fill="#4C72B0" fill-opacity=".3" stroke="#4C72B0" stroke-width="1.4"></circle>
+<text x="120" y="268" text-anchor="middle" class="sdr">input</text>
+<text x="250" y="268" text-anchor="middle" class="sdr">hidden</text>
+<text x="380" y="268" text-anchor="middle" class="sdr">hidden</text>
+<text x="510" y="268" text-anchor="middle" class="sdr">output</text>
+<text x="330" y="294" text-anchor="middle" class="sdr">Units switch off at random during training, so no neuron can rely on any other.</text>
+</svg>

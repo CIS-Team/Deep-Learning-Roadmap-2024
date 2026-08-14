@@ -1,0 +1,46 @@
+<svg viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The LSTM cell" width="100%" style="max-width:800px;height:auto;display:block;margin:0 auto">
+<defs>
+<marker id="l-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<style>
+.tl { font: 500 13px system-ui,sans-serif; fill: currentColor; }
+.sl { font: 400 11px system-ui,sans-serif; fill: currentColor; opacity: .72; }
+.bl { font: 600 14px system-ui,sans-serif; fill: currentColor; }
+.ml { font: italic 13px Georgia,serif; fill: currentColor; }
+.lnl { stroke: currentColor; stroke-width: 1.6; fill: none; opacity:.75;
+           marker-end: url(#l-arrow); }
+.pll { stroke: currentColor; stroke-width: 1.3; fill: none; opacity:.5; }
+.bxl { stroke: currentColor; stroke-opacity:.45; stroke-width:1.4; }
+</style>
+<text x="390" y="22" text-anchor="middle" class="bl">The LSTM cell: one memory highway, three valves</text>
+<line x1="40" y1="72" x2="740" y2="72" stroke="#C44E52" stroke-width="3.5" opacity=".8"/>
+<text x="60" y="58" text-anchor="start" class="tl">c<tspan dy='3' font-size='9'>t-1</tspan></text>
+<text x="722" y="58" text-anchor="end" class="tl">c<tspan dy='3' font-size='9'>t</tspan></text>
+<circle cx="250" cy="72" r="17" fill="#C44E52" fill-opacity="0.3" stroke="#C44E52" class="bxl"/><text x="250" y="72" text-anchor="middle" dominant-baseline="middle" class="tl">&#215;</text>
+<circle cx="470" cy="72" r="17" fill="#C44E52" fill-opacity="0.3" stroke="#C44E52" class="bxl"/><text x="470" y="72" text-anchor="middle" dominant-baseline="middle" class="tl">+</text>
+<text x="250" y="40" text-anchor="middle" class="sl">forget</text>
+<text x="470" y="40" text-anchor="middle" class="sl">write</text>
+<rect x="190" y="140" width="120" height="46" rx="8" fill="#DD8452" fill-opacity="0.22" stroke="#DD8452" class="bxl"/><text x="250.0" y="158.0" text-anchor="middle" dominant-baseline="middle" class="tl">f<tspan dy='3' font-size='9'>t</tspan> = &#963;(&#183;)</text><text x="250.0" y="175.0" text-anchor="middle" dominant-baseline="middle" class="sl">forget gate</text>
+<rect x="340" y="140" width="120" height="46" rx="8" fill="#CCB974" fill-opacity="0.22" stroke="#CCB974" class="bxl"/><text x="400.0" y="158.0" text-anchor="middle" dominant-baseline="middle" class="tl">i<tspan dy='3' font-size='9'>t</tspan> = &#963;(&#183;)</text><text x="400.0" y="175.0" text-anchor="middle" dominant-baseline="middle" class="sl">input gate</text>
+<rect x="340" y="208" width="120" height="44" rx="8" fill="#55A868" fill-opacity="0.22" stroke="#55A868" class="bxl"/><text x="400.0" y="225.0" text-anchor="middle" dominant-baseline="middle" class="tl">g<tspan dy='3' font-size='9'>t</tspan> = tanh(&#183;)</text><text x="400.0" y="242.0" text-anchor="middle" dominant-baseline="middle" class="sl">candidate</text>
+<rect x="560" y="140" width="120" height="46" rx="8" fill="#8172B3" fill-opacity="0.22" stroke="#8172B3" class="bxl"/><text x="620.0" y="158.0" text-anchor="middle" dominant-baseline="middle" class="tl">o<tspan dy='3' font-size='9'>t</tspan> = &#963;(&#183;)</text><text x="620.0" y="175.0" text-anchor="middle" dominant-baseline="middle" class="sl">output gate</text>
+<line x1="250" y1="138" x2="250" y2="92" class="lnl"/>
+<path d="M 400 138 L 400 100 L 452 80" class="lnl"/>
+<path d="M 460 224 C 512 218, 500 112, 484 82" class="lnl"/>
+<path d="M 620 138 L 620 100 L 656 100" class="lnl"/>
+<rect x="660" y="82" width="66" height="36" rx="6" fill="none"  class="bxl"/><text x="693.0" y="100.0" text-anchor="middle" dominant-baseline="middle" class="sl">tanh</text>
+<path d="M 700 74 L 700 78" class="lnl"/>
+<circle cx="700" cy="150" r="16" fill="#8172B3" fill-opacity="0.3" stroke="#8172B3" class="bxl"/><text x="700" y="150" text-anchor="middle" dominant-baseline="middle" class="tl">&#215;</text>
+<path d="M 700 118 L 700 130" class="lnl"/>
+<rect x="40" y="208" width="96" height="44" rx="8" fill="#64B5CD" fill-opacity="0.22" stroke="#64B5CD" class="bxl"/><text x="88.0" y="230.0" text-anchor="middle" dominant-baseline="middle" class="tl">x<tspan dy='3' font-size='9'>t</tspan></text>
+<rect x="40" y="140" width="96" height="46" rx="8" fill="#8172B3" fill-opacity="0.22" stroke="#8172B3" class="bxl"/><text x="88.0" y="163.0" text-anchor="middle" dominant-baseline="middle" class="tl">h<tspan dy='3' font-size='9'>t-1</tspan></text>
+<path d="M 136 163 L 186 163" class="lnl"/>
+<path d="M 136 230 C 240 230, 240 172, 336 166" class="lnl"/>
+<path d="M 136 152 C 300 108, 420 108, 556 150" class="lnl"/>
+<path d="M 700 166 L 700 184" class="lnl"/>
+<text x="700" y="204" text-anchor="middle" class="tl">h<tspan dy='3' font-size='9'>t</tspan></text>
+<circle r="6" fill="#C44E52" opacity=".9"><animateMotion dur="3.2s" repeatCount="indefinite" path="M 40 72 L 740 72"/></circle>
+<text x="390" y="286" text-anchor="middle" class="sl">Information rides the top line through &#215; and + only &#8212; no matrix multiply, no squashing.</text>
+</svg>

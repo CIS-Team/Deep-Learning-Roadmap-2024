@@ -1,0 +1,52 @@
+<svg viewBox="0 0 760 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sliding window over a time series" width="100%" style="max-width:760px;height:auto;display:block;margin:0 auto">
+<defs>
+<marker id="w-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<style>
+.tw { font: 500 13px system-ui,sans-serif; fill: currentColor; }
+.sw { font: 400 11px system-ui,sans-serif; fill: currentColor; opacity: .72; }
+.bw { font: 600 14px system-ui,sans-serif; fill: currentColor; }
+.mw { font: italic 13px Georgia,serif; fill: currentColor; }
+.lnw { stroke: currentColor; stroke-width: 1.6; fill: none; opacity:.75;
+           marker-end: url(#w-arrow); }
+.plw { stroke: currentColor; stroke-width: 1.3; fill: none; opacity:.5; }
+.bxw { stroke: currentColor; stroke-opacity:.45; stroke-width:1.4; }
+</style>
+<text x="380" y="24" text-anchor="middle" class="bw">One long series &#8594; many (input, target) pairs</text>
+<polyline points="56.0,78.0 104.0,62.89308582603007 152.0,53.409616014311986 200.0,53.07974663994823 248.0,62.02626929705149 296.0,76.91890277673444 344.0,92.21396722380146 392.0,102.2179806375843 440.0,103.20701818579903 488.0,94.81291747866076 536.0,80.1603244732549 584.0,64.70356561770524 632.0,54.19631253839168" class="plw"/>
+<circle cx="56.0" cy="78.0" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="104.0" cy="62.9" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="152.0" cy="53.4" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="200.0" cy="53.1" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="248.0" cy="62.0" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="296.0" cy="76.9" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="344.0" cy="92.2" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="392.0" cy="102.2" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="440.0" cy="103.2" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="488.0" cy="94.8" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="536.0" cy="80.2" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="584.0" cy="64.7" r="3" fill="currentColor" opacity=".55"/>
+<circle cx="632.0" cy="54.2" r="3" fill="currentColor" opacity=".55"/>
+<rect x="34" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="56.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>1</tspan></text>
+<rect x="82" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="104.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>2</tspan></text>
+<rect x="130" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="152.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>3</tspan></text>
+<rect x="178" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="200.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>4</tspan></text>
+<rect x="226" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="248.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>5</tspan></text>
+<rect x="274" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="296.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>6</tspan></text>
+<rect x="322" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="344.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>7</tspan></text>
+<rect x="370" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="392.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>8</tspan></text>
+<rect x="418" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="440.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>9</tspan></text>
+<rect x="466" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="488.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>10</tspan></text>
+<rect x="514" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="536.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>11</tspan></text>
+<rect x="562" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="584.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>12</tspan></text>
+<rect x="610" y="118" width="44" height="36" rx="5" fill="none"  class="bxw"/><text x="632.0" y="136.0" text-anchor="middle" dominant-baseline="middle" class="sw">x<tspan dy='3' font-size='9'>13</tspan></text>
+<rect x="34" y="112" width="236" height="48" rx="8" fill="#4C72B0" fill-opacity=".20" stroke="#4C72B0" stroke-width="2"><animate attributeName="x" values="34;82;130;178;226" dur="5s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="274" y="112" width="44" height="48" rx="8" fill="#DD8452" fill-opacity=".38" stroke="#DD8452" stroke-width="2"><animate attributeName="x" values="274;322;370;418;466" dur="5s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="34" y="188" width="14" height="14" rx="3" fill="#4C72B0" fill-opacity=".20" stroke="#4C72B0"/>
+<text x="56" y="199" text-anchor="start" class="sw">input: the last seq_len values</text>
+<rect x="334" y="188" width="14" height="14" rx="3" fill="#DD8452" fill-opacity=".38" stroke="#DD8452"/>
+<text x="356" y="199" text-anchor="start" class="sw">target: the very next value</text>
+<text x="380" y="222" text-anchor="middle" class="sw">The window slides by one step to create the next training sample.</text>
+</svg>

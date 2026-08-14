@@ -1,0 +1,29 @@
+<svg viewBox="0 0 790 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Deployment pipeline" width="100%" style="max-width:790px;height:auto;display:block;margin:0 auto">
+<defs>
+<marker id="dp-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<style>
+.tdp { font: 500 13px system-ui,sans-serif; fill: currentColor; }
+.sdp { font: 400 11px system-ui,sans-serif; fill: currentColor; opacity: .72; }
+.bdp { font: 600 14px system-ui,sans-serif; fill: currentColor; }
+.mdp { font: italic 13px Georgia,serif; fill: currentColor; }
+.lndp { stroke: currentColor; stroke-width: 1.6; fill: none; opacity:.75;
+           marker-end: url(#dp-arrow); }
+.pldp { stroke: currentColor; stroke-width: 1.3; fill: none; opacity:.5; }
+.bxdp { stroke: currentColor; stroke-opacity:.45; stroke-width:1.4; }
+</style>
+<text x="380" y="22" text-anchor="middle" class="bdp">From a trained notebook model to something you can ship</text>
+<rect x="24" y="84" width="132" height="66" rx="8" fill="#4C72B0" fill-opacity="0.26" stroke="#4C72B0" class="bxdp"/><text x="90.0" y="112.0" text-anchor="middle" dominant-baseline="middle" class="tdp">train</text><text x="90.0" y="129.0" text-anchor="middle" dominant-baseline="middle" class="sdp">nn.Module + weights</text>
+<line x1="156" y1="117" x2="172" y2="117" class="lndp"/>
+<rect x="176" y="84" width="132" height="66" rx="8" fill="#55A868" fill-opacity="0.26" stroke="#55A868" class="bxdp"/><text x="242.0" y="112.0" text-anchor="middle" dominant-baseline="middle" class="tdp">serialise</text><text x="242.0" y="129.0" text-anchor="middle" dominant-baseline="middle" class="sdp">state_dict</text>
+<line x1="308" y1="117" x2="324" y2="117" class="lndp"/>
+<rect x="328" y="84" width="132" height="66" rx="8" fill="#8172B3" fill-opacity="0.26" stroke="#8172B3" class="bxdp"/><text x="394.0" y="112.0" text-anchor="middle" dominant-baseline="middle" class="tdp">compile</text><text x="394.0" y="129.0" text-anchor="middle" dominant-baseline="middle" class="sdp">TorchScript / ONNX</text>
+<line x1="460" y1="117" x2="476" y2="117" class="lndp"/>
+<rect x="480" y="84" width="132" height="66" rx="8" fill="#CCB974" fill-opacity="0.26" stroke="#CCB974" class="bxdp"/><text x="546.0" y="112.0" text-anchor="middle" dominant-baseline="middle" class="tdp">optimise</text><text x="546.0" y="129.0" text-anchor="middle" dominant-baseline="middle" class="sdp">quantise, fuse</text>
+<line x1="612" y1="117" x2="628" y2="117" class="lndp"/>
+<rect x="632" y="84" width="132" height="66" rx="8" fill="#DD8452" fill-opacity="0.26" stroke="#DD8452" class="bxdp"/><text x="698.0" y="112.0" text-anchor="middle" dominant-baseline="middle" class="tdp">serve</text><text x="698.0" y="129.0" text-anchor="middle" dominant-baseline="middle" class="sdp">batch + inference_mode</text>
+<text x="380" y="190" text-anchor="middle" class="sdp">Each step trades flexibility for speed: the Python model is easiest to change, the quantised graph is fastest to run.</text>
+<circle r="5" fill="currentColor" opacity=".75"><animateMotion dur="4s" repeatCount="indefinite" path="M 24 117 L 764 117"/></circle>
+</svg>

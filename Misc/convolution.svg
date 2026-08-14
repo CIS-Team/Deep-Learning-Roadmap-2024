@@ -1,0 +1,78 @@
+<svg viewBox="0 0 760 332" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Convolution" width="100%" style="max-width:760px;height:auto;display:block;margin:0 auto">
+<defs>
+<marker id="cv-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<style>
+.tcv { font: 500 13px system-ui,sans-serif; fill: currentColor; }
+.scv { font: 400 11px system-ui,sans-serif; fill: currentColor; opacity: .72; }
+.bcv { font: 600 14px system-ui,sans-serif; fill: currentColor; }
+.mcv { font: italic 13px Georgia,serif; fill: currentColor; }
+.lncv { stroke: currentColor; stroke-width: 1.6; fill: none; opacity:.75;
+           marker-end: url(#cv-arrow); }
+.plcv { stroke: currentColor; stroke-width: 1.3; fill: none; opacity:.5; }
+.bxcv { stroke: currentColor; stroke-opacity:.45; stroke-width:1.4; }
+</style>
+<text x="380" y="22" text-anchor="middle" class="bcv">A filter slides over the input, one receptive field at a time</text>
+<rect x="40" y="60" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="74" y="60" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="108" y="60" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="142" y="60" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="176" y="60" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="210" y="60" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="40" y="94" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="74" y="94" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="108" y="94" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="142" y="94" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="176" y="94" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="210" y="94" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="40" y="128" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="74" y="128" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="108" y="128" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="142" y="128" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="176" y="128" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="210" y="128" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="40" y="162" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="74" y="162" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="108" y="162" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="142" y="162" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="176" y="162" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="210" y="162" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="40" y="196" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="74" y="196" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="108" y="196" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="142" y="196" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="176" y="196" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="210" y="196" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="40" y="230" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="74" y="230" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="108" y="230" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="142" y="230" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="176" y="230" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect x="210" y="230" width="32" height="32" rx="3" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".25"/>
+<rect width="100" height="100" rx="4" fill="#4C72B0" fill-opacity=".28" stroke="#4C72B0" stroke-width="2.4" x="40" y="60"><animate attributeName="x" values="40;74;108;142;40;74;108;142;40;74;108;142;40;74;108;142" dur="6.4s" calcMode="discrete" repeatCount="indefinite"/><animate attributeName="y" values="60;60;60;60;94;94;94;94;128;128;128;128;162;162;162;162" dur="6.4s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<text x="142" y="288" text-anchor="middle" class="scv">input  6&#215;6</text>
+<line x1="268" y1="160" x2="322" y2="160" class="lncv"/>
+<rect x="330" y="132" width="96" height="56" rx="8" fill="#CCB974" fill-opacity="0.3" stroke="#CCB974" class="bxcv"/><text x="378.0" y="155.0" text-anchor="middle" dominant-baseline="middle" class="tcv">kernel</text><text x="378.0" y="172.0" text-anchor="middle" dominant-baseline="middle" class="scv">3&#215;3 weights</text>
+<line x1="426" y1="160" x2="480" y2="160" class="lncv"/>
+<rect x="496" y="94" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="530" y="94" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="564" y="94" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="598" y="94" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="496" y="128" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="530" y="128" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="564" y="128" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="598" y="128" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="496" y="162" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="530" y="162" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="564" y="162" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="598" y="162" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="496" y="196" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="530" y="196" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="564" y="196" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect x="598" y="196" width="32" height="32" rx="3" fill="#55A868" fill-opacity=".10" stroke="#55A868" stroke-opacity=".35"/>
+<rect width="32" height="32" rx="3" fill="#55A868" fill-opacity=".75" stroke="#55A868" stroke-width="2" x="496" y="94"><animate attributeName="x" values="496;530;564;598;496;530;564;598;496;530;564;598;496;530;564;598" dur="6.4s" calcMode="discrete" repeatCount="indefinite"/><animate attributeName="y" values="94;94;94;94;128;128;128;128;162;162;162;162;196;196;196;196" dur="6.4s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<text x="564" y="288" text-anchor="middle" class="scv">feature map  4&#215;4</text>
+<text x="380" y="316" text-anchor="middle" class="scv">Each position multiplies the 9 covered values by the 9 kernel weights and sums them.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg viewBox="0 0 780 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GAN training game" width="100%" style="max-width:780px;height:auto;display:block;margin:0 auto">
+<defs>
+<marker id="gn-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<style>
+.tgn { font: 500 13px system-ui,sans-serif; fill: currentColor; }
+.sgn { font: 400 11px system-ui,sans-serif; fill: currentColor; opacity: .72; }
+.bgn { font: 600 14px system-ui,sans-serif; fill: currentColor; }
+.mgn { font: italic 13px Georgia,serif; fill: currentColor; }
+.lngn { stroke: currentColor; stroke-width: 1.6; fill: none; opacity:.75;
+           marker-end: url(#gn-arrow); }
+.plgn { stroke: currentColor; stroke-width: 1.3; fill: none; opacity:.5; }
+.bxgn { stroke: currentColor; stroke-opacity:.45; stroke-width:1.4; }
+</style>
+<text x="370" y="22" text-anchor="middle" class="bgn">A GAN is two networks playing a game</text>
+<rect x="30" y="96" width="96" height="46" rx="8" fill="#CCB974" fill-opacity="0.3" stroke="#CCB974" class="bxgn"/><text x="78.0" y="119.0" text-anchor="middle" dominant-baseline="middle" class="tgn">z ~ N(0, I)</text>
+<rect x="170" y="96" width="130" height="50" rx="8" fill="#4C72B0" fill-opacity="0.26" stroke="#4C72B0" class="bxgn"/><text x="235.0" y="116.0" text-anchor="middle" dominant-baseline="middle" class="tgn">Generator</text><text x="235.0" y="133.0" text-anchor="middle" dominant-baseline="middle" class="sgn">makes fakes</text>
+<rect x="344" y="96" width="110" height="46" rx="8" fill="#4C72B0" fill-opacity="0.16" stroke="#4C72B0" class="bxgn"/><text x="399.0" y="119.0" text-anchor="middle" dominant-baseline="middle" class="tgn">fake image</text>
+<rect x="344" y="190" width="110" height="46" rx="8" fill="#55A868" fill-opacity="0.2" stroke="#55A868" class="bxgn"/><text x="399.0" y="213.0" text-anchor="middle" dominant-baseline="middle" class="tgn">real image</text>
+<rect x="500" y="138" width="130" height="50" rx="8" fill="#C44E52" fill-opacity="0.24" stroke="#C44E52" class="bxgn"/><text x="565.0" y="158.0" text-anchor="middle" dominant-baseline="middle" class="tgn">Discriminator</text><text x="565.0" y="175.0" text-anchor="middle" dominant-baseline="middle" class="sgn">spots fakes</text>
+<rect x="668" y="138" width="92" height="46" rx="8" fill="#8172B3" fill-opacity="0.24" stroke="#8172B3" class="bxgn"/><text x="714.0" y="161.0" text-anchor="middle" dominant-baseline="middle" class="tgn">real / fake</text>
+<line x1="126" y1="119" x2="166" y2="119" class="lngn"/>
+<line x1="300" y1="119" x2="340" y2="119" class="lngn"/>
+<line x1="454" y1="128" x2="496" y2="152" class="lngn"/>
+<line x1="454" y1="206" x2="496" y2="180" class="lngn"/>
+<line x1="630" y1="163" x2="664" y2="163" class="lngn"/>
+<path d="M 714 136 C 714 40, 235 40, 235 92" class="lngn" stroke-dasharray="5 4"/>
+<text x="470" y="56" text-anchor="middle" class="sgn">the generator's only teacher is the discriminator's mistake</text>
+<text x="370" y="274" text-anchor="middle" class="sgn">G tries to fool D; D tries not to be fooled. Neither wins &#8212; they improve together.</text>
+<circle r="5" fill="#4C72B0"><animateMotion dur="2.8s" repeatCount="indefinite" path="M 126 119 L 340 119 L 500 155"/></circle>
+<circle r="5" fill="#55A868"><animateMotion dur="2.8s" begin="1.4s" repeatCount="indefinite" path="M 344 213 L 460 213 L 500 178"/></circle>
+</svg>
